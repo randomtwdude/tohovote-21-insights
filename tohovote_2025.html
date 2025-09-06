@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tohovote 2025 analysis</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background-color: #121212;
+      color: #ffffff;
+      font-family: Lato, sans-serif;
+    }
+
+    h1 {
+      margin-bottom: 2rem;
+    }
+
+    p {
+      max-width: 1200px;
+      margin: 0.5rem auto;
+      padding: 0 1rem;
+      line-height: 1.5;
+      align-content: center;
+    }
+
+    .button {
+      background-color: #c66d8b;
+      color: #202020;
+      border: none;
+      padding: 1rem 2rem;
+      margin: 0.5rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .button:hover {
+      background-color: #e8d0d1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tohovote 2025 analysis</h1>
+  <p>Number of 1st place (1.0x), 2nd place (0.8x), 3rd-7th place (0.12x) votes, along with comments (0.34x), and supporting works (28.5x) are weighted into a score that measures how devoted a character's fanbase is.</p>
+  <p>The results are adjusted to account for number of votes received, by <i>loosely</i> assuming the votes to be randomly sampled from a multinomial distribution and that the comments and supporting works are independent variables, then taking the 99% confidence lower bound.</p>
+  <p>#votefairy - Fairies are top 5 in both!</p>
+  <h2>Interactive graphs</h2>
+  <a href="tohovote_2025_fav.html" class="button">Favorite ratio</a>
+  <par>Counts the ratios of first place, second place, and other votes</par>
+  <a href="tohovote_2025_pts.html" class="button">Overall score</a>
+  <par>Counts comments and supporting works as well</par>
+</body>
+</html>
